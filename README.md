@@ -30,7 +30,7 @@ One interactive HTML page (`index.html`) covering the full sprint:
 
 ## Notes
 
-- It is an internal operating document, so it carries a `noindex` tag. If you host it on a public GitHub Pages site, anyone with the URL can read it; host the repo **private** if you want it kept in.
+- It is an internal operating document. Every page carries a `noindex` tag, so search engines will not list it. It is deployed as a **public** GitHub Pages site, which means anyone with the link can read it even though it stays out of search results. To keep it fully private instead, make the repo private (note: the live Pages URL stops working on the GitHub Free plan).
 - Numbers in the funnel and charts are a planning model, labelled as such. Tune them to your real conversion rates from week one.
 - No client names anywhere.
 

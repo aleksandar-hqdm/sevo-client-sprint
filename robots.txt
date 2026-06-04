@@ -1,0 +1,4 @@
+# Internal SEvO playbook. Crawlable so the page-level noindex tag is honored,
+# but not meant to be indexed. Every page carries <meta robots noindex>.
+User-agent: *
+Allow: /
